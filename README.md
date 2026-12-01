@@ -1,6 +1,6 @@
 # Hii, I'm Diana 🐈‍⬛
 
-**Computer Science student @ Matcom (University of Havana) · Fullstack Developer**
+**Computer Science student @matcom (University of Havana) · Fullstack Developer**
 
 I build web applications with **React, TypeScript, Node.js and PostgreSQL**, and I enjoy working on projects that combine product, data and systems. Currently open to **internships, social service or junior roles**.
 
@@ -30,10 +30,6 @@ I build web applications with **React, TypeScript, Node.js and PostgreSQL**, and
 | **[Matcom-bench-press](https://github.com/AnaLauraOliva/matcom-bench-press)** | Gym routine management system with multi-role flows and hybrid persistence. | React, Node.js, PostgreSQL, Prisma, Docker |
 
 > More on my pinned repositories 👇
-
-## 📊 GitHub Stats
-
-![Diana's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dimoon2&show_icons=true&hide_title=true&theme=default)
 
 ## 📫 Connect with me
 
