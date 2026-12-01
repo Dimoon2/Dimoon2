@@ -31,6 +31,10 @@ I build web applications with **React, TypeScript, Node.js and PostgreSQL**, and
 
 > More on my pinned repositories 👇
 
+> ## 📊 GitHub Stats
+
+![Diana's GitHub stats](./profile/stats.svg)
+
 ## 📫 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Diana_Martínez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/diana-ma-701620453)
